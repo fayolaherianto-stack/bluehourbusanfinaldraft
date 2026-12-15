@@ -8,7 +8,6 @@ const spotGalleryData = {
       { src: 'choryang5.jpg', alt: 'Choryang Ibagu-gil Overlook' },
       { src: 'choryang7.jpg', alt: 'Choryang Ibagu-gil Overlook' },
       { src: 'choryang8.jpg', alt: 'Choryang Ibagu-gil Overlook' },
-      { src: 'choryang 15.jpg', alt: 'Choryang Ibagu-gil Overlook' },
       { src: 'choryang10.jpg', alt: 'Choryang Ibagu-gil Overlook' }
     ]
   },
