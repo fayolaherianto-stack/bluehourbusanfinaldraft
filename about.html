@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Profile | Blue Hour Busan</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Blue Hour Busan" class="brand-logo">
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">HOME</a>
+        <a href="about.html" class="active">PROFILE</a>
+        <a href="packages.html">TOUR PACKAGES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-sm">BOOK A TOUR</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">&#127769;</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+         <!-- Snow Animation Toggle -->
+<button id="snowToggle" class="snow-toggle"
+        type="button" aria-pressed="true">
+    <span class="snow-toggle-icon">❄</span>
+    <span class="snow-toggle-text">Snow On</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    
+<span class="eyebrow">ABOUT US</span>
+<h1 class="section-title">Our Company Profile</h1>
+<p class="section-sub">
+  More than a travel agency; two students sharing the Busan they fell in love with.
+</p>
+
+<!-- COMPANY INTRODUCTION -->
+<div class="about-feature reveal">
+  <div class="about-feature-image">
+    <img
+      src="profileus.jpg" alt="Busan harbor at night"
+    >
+    <span class="image-caption">DISCOVER THE QUIETER SIDE OF BUSAN</span>
+  </div>
+
+  <div class="about-feature-content">
+    <span class="eyebrow">01. WHO WE ARE</span>
+    <h2>Two Students Who Fell in Love With Quiet Busan</h2>
+
+    <p>
+      We are Blue Hour, a travel startup founded by two international
+      undergraduate students in Busan who fell in love with the quiet,
+      hidden side of the city we now call home.
+    </p>
+
+    <p>
+      When we first moved to Busan from abroad, we realized the city
+      only shows its true soul in calm, unhurried moments away from
+      the crowds, making <strong>Blue Hour</strong> the exact name
+      for the kind of travel we wanted to share.
+    </p>
+
+    <div class="about-signature">
+      <span>BLUE HOUR BUSAN</span>
+      <span>See the familiar differently.</span>
+    </div>
+  </div>
+</div>
+
+<!-- MISSION AND VISION -->
+<div class="purpose-grid reveal">
+  <div class="purpose-card mission-card">
+    <div class="purpose-top">
+      <span class="purpose-number">02 </span>
+      <span class="purpose-icon">✦</span>
+    </div>
+    <h3>Our Mission</h3>
+    <p>
+      Create a very local-like experience as close as possible,
+      while delivering a fun and heartwarming tour.
+    </p>
+    <span class="purpose-footer">WHAT WE DO</span>
+  </div>
+
+  <div class="purpose-card vision-card">
+    <div class="purpose-top">
+      <span class="purpose-number">02 </span>
+      <span class="purpose-icon">⌖</span>
+    </div>
+    <h3>Our Vision</h3>
+    <p>
+      Become a trusted local tourism brand that stands as the go-to
+      travel agency for authentic Busan stories.
+    </p>
+    <span class="purpose-footer">WHERE WE ARE GOING</span>
+  </div>
+</div>
+
+<!-- TEAM PROFILE -->
+<div class="team-heading">
+    <span class="eyebrow">03. OUR TEAM PROFILE</span>
+    <h2 class="section-title">Meet Your Storyteller Guides</h2>
+  </div>
+  
+
+<div class="team-grid">
+
+ <div class="team-showcase">
+  <!-- Kartu 1: Tamang Urmila -->
+  <article class="member-box reveal">
+    <div class="member-photo">
+      <img src="urmila1.jpg" alt="Tamang Urmila">
+      <span class="member-num">01</span>
+    </div>
+    <div class="member-body">
+      <span class="member-role">FOUNDER · STORYTELLER</span>
+      <h3>Tamang Urmila</h3>
+      <p class="member-quote">“I love exploring places that are less crowded but carry lots of stories and meaning. Blue Hour Busan brings together the places we have personally explored and loved.”</p>
+      <div class="member-tagline">FINDING STORIES IN QUIET PLACES</div>
+    </div>
+  </article>
+
+  <!-- Kartu 2: Herianto Fayola -->
+  <article class="member-box reveal" style="--delay: 0.12s">
+    <div class="member-photo">
+      <img src="fayola1.jpg" alt="Herianto Fayola">
+      <span class="member-num">02</span>
+    </div>
+    <div class="member-body">
+      <span class="member-role">CO-FOUNDER · LOCAL EXPLORER</span>
+      <h3>Herianto Fayola</h3>
+      <p class="member-quote">“I have been living here for more than two years, and I really like Busan, so I would love to introduce Busan to other people!”</p>
+      <div class="member-tagline">SHARING THE CITY WE CALL HOME</div>
+    </div>
+  </article>
+</div>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>BLUE HOUR BUSAN</h3><p>See the familiar differently.</p></div>
+      <div><h3>Contact</h3><p>Busan Station (Exit 7), Dong-gu, Busan<br>hello@bluehourbusan.kr</p></div>
+      <div><h3>Tour Hours</h3><p>Tue – Sun: 09:30 – 15:45</p></div>
+    </div>
+    <p class="copyright">&copy; 2026 Blue Hour Busan</p>
+  </footer>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+  <script src="main.js"></script>
+</body>
+</html>

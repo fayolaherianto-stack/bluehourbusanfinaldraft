@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Blue Hour Busan</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="image/logo.png" alt="Blue Hour Busan Logo" class="brand-logo">
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">PROFILE</a>
+        <a href="packages.html">TOUR PACKAGES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-sm">BOOK A TOUR</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">&#127769;</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <!-- Snow Animation Toggle -->
+<button id="snowToggle" class="snow-toggle"
+        type="button" aria-pressed="true">
+    <span class="snow-toggle-icon">❄</span>
+    <span class="snow-toggle-text">Snow On</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+<!-- ===== Cinematic Homepage Hero ===== -->
+<section class="hero-full">
+    <!-- Lapisan gambar background agar bisa auto-slide -->
+    <div class="hero-bg-slideshow" aria-hidden="true">
+        <img id="heroBgImg" src="firstpage.jpg" alt="">
+    </div>
+
+    <div class="hero-content container">
+        <span class="hero-location">
+            ✦ BUSAN, SOUTH KOREA
+        </span>
+        <span class="hero-eyebrow">
+            SEE THE FAMILIAR DIFFERENTLY
+        </span>
+        <h1>
+            Discover the <br>
+            <span>Hidden Side of Busan.</span>
+        </h1>
+        <p class="hero-description">
+            Not just another trip. Discover the hidden stories,
+            local charm, and breathtaking places that make
+            Busan unforgettable.
+        </p>
+        <div class="hero-actions">
+            <a href="packages.html" class="btn hero-btn">
+                Explore Our Tours &rarr;
+            </a>
+            <a href="about.html" class="hero-story-link">
+                Discover Our Story ↗
+            </a>
+        </div>
+    </div>
+    <div class="hero-bottom">
+        <span>YOUR JOURNEY, A DIFFERENT PERSPECTIVE.</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+</section>
+
+<!-- ===== DESTINATION SPOTLIGHTS (DI ATAS CALM & AUTHENTIC WALKS) ===== -->
+<section class="section container destination-spotlights">
+  <div class="text-center">
+    <h2 class="section-title">Destination Spotlights</h2>
+  </div>
+
+  <div class="spotlights-grid">
+    <article class="spotlight-card reveal">
+      <img src="cover1.jpg" alt="Choryang Ibagu-gil">
+      <div class="spotlight-body">
+        <span class="spotlight-tag">REMEMBER</span>
+        <h3>Choryang Ibagu-gil</h3>
+        <p>Step into Busan's living history—a charming hillside village where colourful houses, narrow alleys, and stunning harbor views come together.</p>
+        <a href="gallery.html?spot=choryang" class="spotlight-link">Explore here &rarr;</a>
+      </div>
+    </article>
+
+    <article class="spotlight-card reveal" style="--delay: 0.1s">
+      <img src="f1963-1.jpg" alt="F1963">
+      <div class="spotlight-body">
+        <span class="spotlight-tag">REIMAGINE</span>
+        <h3>F1963</h3>
+        <p>From wire factory to culture factory. Combining striking industrial architecture, lush bamboo groves, contemporary art spaces, and cozy cafés.</p>
+        <a href="gallery.html?spot=f1963" class="spotlight-link">Explore here &rarr;</a>
+      </div>
+    </article>
+
+    <article class="spotlight-card reveal" style="--delay: 0.2s">
+      <img src="murundae2.jpg" alt="Morundae">
+      <div class="spotlight-body">
+        <span class="spotlight-tag">REDISCOVER</span>
+        <h3>Morundae</h3>
+        <p>A scenic coastal peninsula in Dadae-dong—known for its dramatic sea cliffs, pine forest trails, and panoramic ocean views.</p>
+        <a href="gallery.html?spot=morundae" class="spotlight-link">Explore here &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+   
+    </section>
+
+<!-- COZY WINTER COLLECTION -->
+
+<section class="winter-collection">
+    <div class="container">
+
+        <div class="winter-heading">
+            <span class="winter-label">
+                ✦ THE WINTER EDITION ✦
+            </span>
+
+            <h2>Find Your Cozy Side of Busan</h2>
+
+            <p>
+                From peaceful coastal views to hidden cafés
+                and beautiful night streets, discover the
+                warmer moments of Busan this winter.
+            </p>
+        </div>
+
+      
+
+        <div class="winter-divider">
+            ✦ ❄ ✦ ❄ ✦
+        </div>
+
+    </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>BLUE HOUR BUSAN</h3><p>See the familiar differently.</p></div>
+      <div><h3>Contact</h3><p>Busan Station (Exit 7), Dong-gu, Busan<br>hello@bluehourbusan.kr</p></div>
+      <div><h3>Tour Hours</h3><p>Tue – Sun: 09:30 – 15:45</p></div>
+    </div>
+    <p class="copyright">&copy; 2026 Blue Hour Busan</p>
+  </footer>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+  <script src="main.js"></script>
+</body>
+</html>

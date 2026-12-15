@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Book | Blue Hour Busan</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Blue Hour Busan Logo" class="brand-logo">
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">HOME</a>
+        <a href="about.html">PROFILE</a>
+        <a href="packages.html">TOUR PACKAGES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-sm">BOOK A TOUR</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">&#127769;</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+        <!-- Snow Animation Toggle -->
+<button id="snowToggle" class="snow-toggle"
+        type="button" aria-pressed="true">
+    <span class="snow-toggle-icon">❄</span>
+    <span class="snow-toggle-text">Snow On</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <span class="eyebrow">CONTACT US</span>
+    <h1 class="section-title">Book Your Busan Story</h1>
+    <p class="section-sub">Choose your tour, pick a date, and let's explore Busan together!</p>
+
+    <div class="contact-grid">
+      <!-- Left: Interactive Package Selector -->
+      <div class="info-box">
+        <h2>Package Selector</h2>
+        <label>1. Select Tour</label>
+        <div class="tour-options">
+          <div class="tour-choice selected" data-type="group" data-price="79999">
+            <strong>Small-Group Tour</strong>
+            <p style="margin:6px 0; color:var(--primary); font-weight:700;">&#8361;79,999 / person</p>
+            <small>Shared van (max 8 guests), guide, and included tasting.</small>
+          </div>
+          <div class="tour-choice" data-type="private" data-price="420000">
+            <strong>Private Van Tour</strong>
+            <p style="margin:6px 0; color:var(--primary); font-weight:700;">&#8361;420,000 / group</p>
+            <small>Private van and guide for up to 7 guests.</small>
+          </div>
+        </div>
+
+        <label for="tourDate">2. Select Date (Available: Tue–Sun)</label>
+        <input type="date" id="tourDate" style="width:100%; margin-bottom:16px;">
+
+        <label>3. Select Guests (1 – 8 guests)</label>
+        <div class="guest-counter">
+          <button type="button" id="minusGuest">&minus;</button>
+          <strong id="guestCount">1</strong>
+          <button type="button" id="plusGuest">+</button>
+        </div>
+
+        <label for="pickupPoint">4. Select Pickup Point</label>
+        <select id="pickupPoint" style="width:100%;">
+          <option>Busan Station (Exit 7) – 206 Jungang-daero, Dong-gu, Busan</option>
+          <option>Seomyeon Station (Exit 12) – Busanjin-gu, Busan</option>
+        </select>
+
+        <div class="total-banner" id="totalPriceDisplay">
+          Total Price: &#8361;79,999 (1 guest)
+        </div>
+      </div>
+
+      <!-- Right: Quick Inquiry Form (Block 7.4) -->
+      <div class="info-box">
+        <h2>Quick Inquiry</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">Fill out the form below and we'll get back to you soon!</p>
+
+        <form id="contactForm">
+          <label for="name">Name *</label>
+          <input type="text" id="name" placeholder="Your name">
+
+          <label for="email">Email *</label>
+          <input type="text" id="email" placeholder="you@email.com">
+
+          <label for="messenger">WhatsApp / KakaoTalk ID (Optional)</label>
+          <input type="text" id="messenger" placeholder="e.g. 010-1234-5678">
+
+          <label for="packageInterest">Package Interest</label>
+          <select id="packageInterest">
+            <option value="Small-Group Tour">Small-Group Tour (₩79,999/person)</option>
+            <option value="Private Van Tour">Private Van Tour (₩420,000/group)</option>
+          </select>
+
+          <label for="message">Message *</label>
+          <textarea id="message" rows="4" placeholder="Tell us about your preferred date or any questions..."></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="formResult"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>BLUE HOUR BUSAN</h3><p>See the familiar differently.</p></div>
+      <div><h3>Contact</h3><p>Busan Station (Exit 7), Dong-gu, Busan<br>hello@bluehourbusan.kr</p></div>
+      <div><h3>Tour Hours</h3><p>Tue – Sun: 09:30 – 15:45</p></div>
+    </div>
+    <p class="copyright">&copy; 2026 Blue Hour Busan</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery & Map | Blue Hour Busan</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Blue Hour Busan Logo" class="brand-logo">
+      </a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="index.html">HOME</a>
+        <a href="about.html">PROFILE</a>
+        <a href="packages.html">TOUR PACKAGES</a>
+        <a href="gallery.html" class="active" aria-current="page">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-sm">BOOK A TOUR</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch theme">🌙</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+         <!-- Snow Animation Toggle -->
+<button id="snowToggle" class="snow-toggle"
+        type="button" aria-pressed="true">
+    <span class="snow-toggle-icon">❄</span>
+    <span class="snow-toggle-text">Snow On</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+ <main class="section container">
+    <span class="eyebrow">VISUAL JOURNEY</span>
+    <h1 class="section-title gallery-title-anim">Photo Gallery</h1>
+    <p class="section-sub">Select a destination tab above to switch places, and use the arrows to cycle through photos of that spot.</p>
+
+    <!-- Spot Tabs: switches destination -->
+    <div class="spot-tabs" role="tablist" aria-label="Select destination">
+      <button type="button" class="spot-tab active" data-spot="choryang" role="tab" aria-selected="true">Choryang Ibagu-gil</button>
+      <button type="button" class="spot-tab active" data-spot="f1963" role="tab" aria-selected="false">F1963</button>
+      <button type="button" class="spot-tab active" data-spot="morundae" role="tab" aria-selected="false">Morundae</button>
+    </div>
+
+    <!-- Editorial Showcase -->
+    <div class="spot-showcase" id="spotShowcase">
+      <div class="spot-hero">
+        <button type="button" class="slider-arrow prev" id="prevPhoto" aria-label="Previous photo in this spot">&#10094;</button>
+        <button type="button" class="slider-arrow next" id="nextPhoto" aria-label="Next photo in this spot">&#10095;</button>
+        <img id="heroImg" src="choryang2.jpg" alt="Choryang Ibagu-gil">
+        <div class="spot-hero-text">
+          <h2 id="heroTitle">Choryang Ibagu-gil</h2>
+          <p id="heroTagline">A storytelling walk with history</p>
+        </div>
+      </div>
+
+      <!-- About + Bento Photos per Spot -->
+      <div class="spot-panel active" data-spot-panel="choryang">
+        <div class="spot-bento">
+          <div class="spot-about">
+            <div>
+              <div class="spot-about-label">ABOUT</div>
+              <h3>Step into Busan’s Living History</h3>
+              <p>Choryang Ibagu-gil is a charming hillside village where colourful houses, narrow alleys, and stunning harbor views come together. Once a historic residential area, it is now a beloved cultural spot that shows the heart and soul of Busan.</p>
+            </div>
+            <div class="spot-badge" aria-hidden="true">🚋</div>
+          </div>
+          <img class="spot-photo-tall zoomable" src="choryang 15.jpg" alt="Choryang Ibagu-gil Hillside">
+          <div class="spot-photo-stack">
+            <img class="zoomable" src="choryang 11.jpg" alt="Choryang Ibagu-gil Stairs">
+            <img class="zoomable" src="choryang6.jpg" alt="Choryang Ibagu-gil Overlook">
+          </div>
+        </div>
+      </div>
+
+      <div class="spot-panel" data-spot-panel="f1963">
+        <div class="spot-bento">
+          <div class="spot-about">
+            <div>
+              <div class="spot-about-label">ABOUT</div>
+              <h3>Reimagining a Former Wire Factory</h3>
+              <p>Transformed from a 1963 wire manufacturing plant into a vibrant cultural complex, F1963 blends raw steel architecture with bamboo gardens, independent bookstores, and contemporary exhibitions.</p>
+            </div>
+            <div class="spot-badge" aria-hidden="true">🎋</div>
+          </div>
+          <img class="spot-photo-tall zoomable" src="f1963-13.jpg" alt="F1963 Courtyard">
+          <div class="spot-photo-stack">
+              <img class="zoomable" src="f1963-1.jpg" alt="F1963 Architecture">
+              <img class="zoomable" src="f1963-7.jpg" alt="F1963 Space">
+          </div>
+        </div>
+      </div>
+
+      <div class="spot-panel" data-spot-panel="morundae">
+        <div class="spot-bento">
+          <div class="spot-about">
+            <div>
+              <div class="spot-about-label">ABOUT</div>
+              <h3>Where Forest Trails Meet the Sea</h3>
+              <p>Tucked along the southern coast, Morundae offers dramatic sea cliffs, pine-shaded walking paths, and panoramic ocean horizons; a peaceful hideaway away from Busan's busy city streets.</p>
+            </div>
+            <div class="spot-badge" aria-hidden="true">🌊</div>
+          </div>
+          <img class="spot-photo-tall zoomable" src="murundae6.jpg" alt="Morundae Coast">
+          <div class="spot-photo-stack">
+            <img class="zoomable" src="murundae7.jpg" alt="Morundae 2">
+            <img class="zoomable" src="morundae8.jpg" alt="Morundae 3">
+          </div>
+        </div>
+      </div>
+
+      <div class="spot-dots" id="photoDots"></div>
+    </div>
+
+    <!-- Interactive Explore on the Map -->
+    <section class="section">
+      <h2 class="section-title">Explore on the Map</h2>
+      <p class="section-sub">Find our tour destinations across Busan!</p>
+
+      <div class="map-box">
+        <div class="map-spots">
+          <button type="button" class="map-spot-btn active" data-lat="35.1180" data-lng="129.0365" data-desc="Walk the historic hillside and 168 Stairs.">1. Choryang Ibagu-gil</button>
+          <button type="button" class="map-spot-btn" data-lat="35.1773" data-lng="129.1152" data-desc="Experience a creative space in a former wire factory.">2. F1963</button>
+          <button type="button" class="map-spot-btn" data-lat="35.0398" data-lng="128.9675" data-desc="Explore the coastal rocks and scenery at Murundae.">3. Morundae</button>
+          <p id="mapHighlightDesc" class="map-desc">Walk the historic hillside and 168 Stairs.</p>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            id="busanMap"
+            title="Busan Tour Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=129.0265%2C35.1120%2C129.0465%2C35.1240&layer=mapnik&marker=35.1180%2C129.0365">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">×</button>
+    <img id="lightboxImg" alt="">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>BLUE HOUR BUSAN</h3><p>See the familiar differently.</p></div>
+      <div><h3>Contact</h3><p>Busan Station (Exit 7), Dong-gu, Busan<br>hello@bluehourbusan.kr</p></div>
+      <div><h3>Tour Hours</h3><p>Tue – Sun: 09:30 – 15:45</p></div>
+    </div>
+    <p class="copyright">© 2026 Blue Hour Busan</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

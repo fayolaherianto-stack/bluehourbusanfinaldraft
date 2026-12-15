@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages | Blue Hour Busan</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Blue Hour Busan Logo" class="brand-logo">
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">HOME</a>
+        <a href="about.html">PROFILE</a>
+        <a href="packages.html">TOUR PACKAGES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-sm">BOOK A TOUR</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">&#127769;</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+       <!-- Snow Animation Toggle -->
+<button id="snowToggle" class="snow-toggle"
+        type="button" aria-pressed="true">
+    <span class="snow-toggle-icon">❄</span>
+    <span class="snow-toggle-text">Snow On</span>
+</button>  
+    </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <span class="eyebrow">1-DAY HIDDEN BUSAN TOUR</span>
+    <h1 class="section-title">Three stories, one unforgettable journey.</h1>
+    <p class="section-sub">Remember at Choryang Ibagu-gil, Reimagine at F1963, and Rediscover at Morundae.</pws> 
+<section class="tour-details" id="tour-details">
+
+    <!-- LEFT SIDE: DAILY ITINERARY -->
+    <div class="itinerary-card">
+        <div class="section-heading">
+            <span class="small-heading">YOUR DAY IN BUSAN</span>
+            <h2>Daily Itinerary</h2>
+            <p>Seven memorable hours exploring the hidden side of Busan.</p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">09:00 – 09:30 AM · Pickup</span>
+                    <h3>Busan Station (Exit 7)</h3>
+                    <p>Meet your bilingual storyteller guide, receive a warm welcome, and board our comfortable small-group van.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">09:30 – 11:30 AM</span>
+                    <h3>Choryang Ibagu-gil (Discover)</h3>
+                    <p>Explore the historic hillside village, walk the famous 168 Stairs, discover local stories, and enjoy panoramic harbour views.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">11:30 AM – 12:30 PM</span>
+                    <h3>Local Lunch Break</h3>
+                    <p>Enjoy free time to discover Korean food and local restaurants around the area. Lunch is self-paid.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">12:30 – 02:30 PM</span>
+                    <h3>Morundae (Reconnect with Nature)</h3>
+                    <p>Enjoy peaceful forest trails, rocky coastlines, refreshing sea views, and beautiful photography spots.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">02:30 – 03:30 PM</span>
+                    <h3>Scenic Drive to F1963</h3>
+                    <p>Relax during the journey to our final destination and enjoy the changing scenery of Busan.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">03:30 – 05:30 PM</span>
+                    <h3>F1963 (Explore Creativity)</h3>
+                    <p>Discover the former wire factory transformed into a cultural space with art, books, exhibitions, gardens, and cafés.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item last-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="time-badge">05:30 – 07:00 PM · Drop-off</span>
+                    <h3>Return to Busan Station</h3>
+                    <p>Relax on the return journey, share your favourite moments, and conclude your memorable Busan experience.</p>
+                </div>
+            </div>
+
+        </div>
+        <p class="schedule-note">
+            * Schedule may vary depending on weather and traffic conditions.
+        </p>
+    </div>
+    <!-- RIGHT SIDE: PRICE AND SERVICES -->
+    <div class="tour-sidebar">
+        <!-- PRICE CARD -->
+        <div class="price-card">
+            <span class="price-label">YOUR HIDDEN BUSAN EXPERIENCE</span>
+            <h2>₩79,999</h2>
+            <p>per person</p>
+            <span class="group-label">Small Group · Maximum 6–8 Guests</span>
+
+            <a href="contact.html" class="reserve-button">
+                Reserve Your Spot →
+            </a>
+
+            <div class="price-extra">
+                <span>Private Van Option</span>
+                <strong>₩420,000 / group</strong>
+                <small>Up to 7 people</small>
+            </div>
+        </div>
+        <!-- INCLUDED CARD -->
+        
+<!-- WHAT'S INCLUDED -->
+<details>
+    <summary class="service-heading included-heading">
+        <span>✓</span>
+        <h3>What's Included</h3>
+        <span class="toggle-icon">⌄</span>
+    </summary>
+
+    <div class="service-list">
+
+        <div class="service-item">
+            <span class="service-icon">🚐</span>
+            <div>
+                <strong>Round-Trip Transportation</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">🗣️</span>
+            <div>
+                <strong>Bilingual Tour Guide</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">👥</span>
+            <div>
+                <strong>Small-Group Experience</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">🎟️</span>
+            <div>
+                <strong>Admission Fees</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">🥤</span>
+            <div>
+                <strong>Local Snack & Drink</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">💧</span>
+            <div>
+                <strong>Refreshments & Keepsake</strong>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">📸</span>
+            <div>
+                <strong>Digital Travel Photos</strong>
+            </div>
+        </div>
+
+    </div>
+</details>
+            <!-- NOT INCLUDED CARD -->
+            <details>
+                <summary class="service-heading excluded-heading">
+                    <span>✕</span>
+                    <h3>What's Not Included</h3>
+                    <span class="toggle-icon">⌄</span>
+                </summary>
+                <div class="service-list">
+                    <div class="service-item">
+                        <span class="service-icon">🍜</span>
+                        <div>
+                            <strong>Full Meals</strong>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-icon">🏨</span>
+                        <div>
+                            <strong>Hotel Pickup & Drop-off</strong>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <span class="service-icon">🛍️</span>
+                        <div>
+                            <strong>Personal Expenses</strong>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <span class="service-icon">🛡️</span>
+                        <div>
+                            <strong>Travel Insurance</strong>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <span class="service-icon">💝</span>
+                        <div>
+                            <strong>Gratuities</strong>
+                        </div>
+                    </div>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="booking-note">
+            <span>✦</span>
+            <p><strong>Travel tip:</strong> Wear comfortable walking shoes and bring your camera to capture every hidden moment!</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="section">
+      <h2 class="section-title text-center">Destination Spotlights</h2>
+      <div class="card-grid">
+        <article class="card" id="choryang">
+          <img src="choryang 12.jpg" alt="Choryang Ibagu-gil">
+          <div class="card-body">
+            <span class="eyebrow">REMEMBER</span>
+            <h3>Choryang Ibagu-gil</h3>
+            <p>Step into Busan's living history—a charming hillside village where colourful houses, narrow alleys, and stunning harbor views come together.</p>
+          </div>
+        </article>
+
+        <article class="card" id="f1963">
+          <img src="f1963-9.jpg" alt="F1963">
+          <div class="card-body">
+            <span class="eyebrow">REIMAGINE</span>
+            <h3>F1963</h3>
+            <p>From wire factory to culture factory. Combining striking industrial architecture, lush bamboo groves, contemporary art spaces, and cozy cafés.</p>
+          </div>
+        </article>
+<article class="card" id="morundae">
+          <img src="murundae3.jpg" alt="Morundae">
+          <div class="card-body">
+            <span class="eyebrow">REDISCOVER</span>
+            <h3>Morundae</h3>
+            <p>A scenic coastal peninsula in Dadae-dong—known for its dramatic sea cliffs, pine forest trails, and panoramic ocean views.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>BLUE HOUR BUSAN</h3><p>See the familiar differently.</p></div>
+      <div><h3>Contact</h3><p>Busan Station (Exit 7), Dong-gu, Busan<br>hello@bluehourbusan.kr</p></div>
+      <div><h3>Tour Hours</h3><p>Tue – Sun: 09:30 – 15:45</p></div>
+    </div>
+    <p class="copyright">&copy; 2026 Blue Hour Busan</p>
+  </footer>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+  <script src="main.js"></script>
+</body>
+</html>
