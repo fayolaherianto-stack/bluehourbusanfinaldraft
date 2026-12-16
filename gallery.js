@@ -34,7 +34,7 @@ const spotGalleryData = {
       { src: 'morundae8.jpg', alt: 'Morundae Ocean Horizon' },
       { src: 'murundae3.jpg', alt: 'Morundae Ocean Horizon' },
       { src: 'murundae5.jpg', alt: 'Morundae Ocean Horizon' },
-      { src: 'morundae7.jpg', alt: 'Morundae Ocean Horizon' },
+      { src: 'murundae7.jpg', alt: 'Morundae Ocean Horizon' },
     ]
   }
 };
