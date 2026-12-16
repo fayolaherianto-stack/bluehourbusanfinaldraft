@@ -31,7 +31,7 @@ const spotGalleryData = {
     tagline: 'A quiet coastal escape in Busan',
     photos: [
       { src: 'murundae2.jpg', alt: 'Morundae Coastal Cliffs' },
-      { src: 'morundae8.jpg', alt: 'Morundae Ocean Horizon' },
+      { src: 'morundae 8.jpg', alt: 'Morundae Ocean Horizon' },
       { src: 'murundae3.jpg', alt: 'Morundae Ocean Horizon' },
       { src: 'murundae5.jpg', alt: 'Morundae Ocean Horizon' },
       { src: 'murundae7.jpg', alt: 'Morundae Ocean Horizon' },
