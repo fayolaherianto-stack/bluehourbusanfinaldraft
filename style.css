@@ -3651,3 +3651,49 @@ html.snow-disabled #winter-snow-container {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Desktop defaults */
+.nav-toggle {
+  display: none;
+}
+
+/* Mobile breakpoint */
+@media (max-width: 900px) {
+  .header-inner {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .brand-logo {
+    max-width: 130px;
+    height: auto;
+  }
+
+  /* Show hamburger button on mobile */
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Collapse the horizontal nav links into a dropdown on mobile */
+  .site-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    order: 3;
+    padding: 12px 0;
+  }
+
+  /* Shown when main.js toggles .open or .active on #siteNav */
+  .site-nav.open,
+  .site-nav.active {
+    display: flex;
+  }
+
+  /* Optional: hide "BOOK A TOUR" button on very narrow screens so toggles fit */
+  .header-actions .btn-sm {
+    display: none;
+  }
+}
